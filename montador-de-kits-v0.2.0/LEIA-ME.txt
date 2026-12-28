@@ -1,0 +1,19 @@
+MONTADOR DE KITS v0.2.0 (Escape from Tarkov)
+
+COMO USAR
+1. Extraia o zip em uma pasta.
+2. Abra montador-de-kits.html com dois cliques (Chrome ou Edge).
+3. Na primeira vez ele baixa os dados do tarkov.dev. Depois abre sem internet
+   (as fotos e o EFTForge continuam precisando dela).
+
+Para usar, basta o montador-de-kits.html. As outras pastas sao o codigo-fonte.
+
+SEUS KITS
+Ficam salvos no navegador em que voce abriu o arquivo. Em "Kits salvos", use
+"Exportar todos" para ter uma copia, e "Copiar codigo" para mandar a um amigo.
+
+PASTAS
+src/       codigo: motor (calculos e gerador), 3D, formas (cor e contorno das pecas), telas, textos e ajuda
+vendor/    bibliotecas three.js e lz-string
+testes/    testes automaticos e gerador de dados ficticios de teste
+montar.py  junta tudo no montador-de-kits.html (python3 montar.py)
